@@ -1,4 +1,4 @@
-# CodeAlpha_StudentGradeTracker
+# StudentGradeTracker
 
 A console-based Java application for inputting and managing student grades across multiple subjects. It calculates averages, highest, and lowest scores, and displays formatted summary reports.
 
